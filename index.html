@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Top 10 Spotify Monthly Listeners</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="container-fluid bg-dark py-2">
+  <div class="row align-items-center">
+   
+    <div class="col-6 col-md-3">
+      <span class="navbar-brand text-white">Spotify Stats</span>
+    </div>
+
+    <div class="col-md-6 d-none d-md-flex justify-content-center">
+      <a href="https://www.spotify.com/account/" target="_blank" class="nav-link-custom">Account</a>
+      <a href="https://spotify.com" target="_blank" class="nav-link-custom">Spotify</a>
+    </div>
+
+    <div class="col-6 d-flex d-md-none justify-content-end">
+      <button class="btn btn-dark" id="mobileMenuBtn">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 d-md-none">
+      <div class="mobile-dropdown bg-dark text-center" id="mobileDropdown">
+        <a href="https://www.spotify.com/account/" target="_blank" class="nav-link-custom d-block">Account</a>
+        <a href="https://spotify.com" target="_blank" class="nav-link-custom d-block">Spotify</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="header-container">
+    <h1>Top 10 Spotify Monthly Listeners</h1>
+</div>
+
+<div class="list-container">
+    <ol>
+        <li>Bruno Mars — 133,758,601</li>
+        <li>The Weeknd — 119,321,379</li>
+        <li>Taylor Swift — 105,626,417</li>
+        <li>Rihanna — 104,741,325</li>
+        <li>Justin Bieber — 103,515,961</li>
+        <li>Bad Bunny — 101,419,371</li>
+        <li>Lady Gaga — 96,575,253</li>
+        <li>Coldplay — 93,582,205</li>
+        <li>Billie Eilish — 91,068,283</li>
+        <li>Drake — 88,000,000</li>
+    </ol>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const mobileBtn = document.getElementById('mobileMenuBtn');
+  const mobileDropdown = document.getElementById('mobileDropdown');
+
+  mobileBtn.addEventListener('click', () => {
+    mobileDropdown.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
